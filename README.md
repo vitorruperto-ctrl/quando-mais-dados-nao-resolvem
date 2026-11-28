@@ -1,3 +1,5 @@
+**Português (Brasil)** · [English](README.en.md)
+
 # P1 | Quando mais dados não resolvem
 
 **Vitor Ruperto · Pesquisa independente**  
