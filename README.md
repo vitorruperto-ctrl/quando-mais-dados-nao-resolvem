@@ -40,9 +40,33 @@ Cada linha resume 1.200 repetições. Uma repetição contou como sucesso quando
 
 Antes de pedir mais dados, eu verificaria **qual parâmetro a decisão exige** e **qual variação permite estimá-lo**. Na Igualação, importa observar escolhas e contrastes de reforço; em Hursh, onde os preços caem na curva; no multinível, se a variação está dentro ou entre os grupos. Assim, a pergunta muda de “quantas linhas temos?” para “quais observações trazem informação nova para essa decisão?”.
 
-## Referências
+## Referências selecionadas
 
-- [Hursh & Silberberg (2008), *Economic demand and essential value*](https://doi.org/10.1037/0033-295X.115.1.186).
-- [Morris, White & Crowther (2019), *Using simulation studies to evaluate statistical methods*](https://doi.org/10.1002/sim.8086).
+### Economia Comportamental Operante
+
+- [Foxall, G. R. (org., 2016). *The Routledge Companion to Consumer Behavior Analysis*. Routledge](https://www.routledge.com/The-Routledge-Companion-to-Consumer-Behavior-Analysis/Foxall/p/book/9780415729925). Cap. 6, Sigurdsson e Foxall, sobre Igualação do laboratório ao mercado; cap. 8, Oliveira-Castro e Foxall, sobre dimensões da elasticidade; cap. 9, Yan e Foxall, sobre valor essencial e o BPM; cap. 10, Rogers, Morgan e Foxall, como exemplo de análise hierárquica do consumo.
+
+### Igualação
+
+- [Baum (1974). *On two types of deviation from the matching law: Bias and undermatching*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1333261/). Formulação generalizada que separa sensibilidade ao reforço e viés de escolha.
+- [Schmitt (1974). *Effects of reinforcement rate and reinforcer magnitude on choice behavior of humans*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1333213/) e [Rasmussen e Newland (2008). *Asymmetry of reinforcement and punishment in human choice*](https://pmc.ncbi.nlm.nih.gov/articles/PMC2251321/). Precedentes experimentais para contrastes entre alternativas, não para importar tamanhos amostrais ou parâmetros de varejo.
+
+### Demanda de Hursh
+
+- [Hursh e Silberberg (2008). *Economic demand and essential value*](https://doi.org/10.1037/0033-295X.115.1.186). Fonte da curva exponencial e da interpretação de Q₀ e α.
+- [Yan, Foxall e Doyle (2012). *Patterns of Reinforcement and the Essential Value of Brands: II. Evaluation of a Model of Consumer Choice*](https://doi.org/10.1007/BF03395809). Aplicação às compras de marcas substituíveis, usada como referência de interpretação, sem transportar os coeficientes para a simulação.
+- [Raue et al. (2009). *Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood*](https://doi.org/10.1093/bioinformatics/btp358). Referência metodológica para o diagnóstico de identificabilidade prática por perfis, não para definir o critério de recuperação de Hursh.
+
+### Multinível e econometria de painéis
+
+- [Maas e Hox (2005). *Sufficient sample sizes for multilevel modeling*](https://joophox.net/publist/methodology05.pdf). Precedente para cruzar número e tamanho dos grupos e avaliar efeitos fixos e componentes de variância separadamente.
+- [Oliveira-Castro, Foxall e Schrezenmaier (2006). *Consumer brand choice: Individual and group analyses of demand elasticity*](https://doi.org/10.1901/jeab.2006.51-04). Referência empírica, no consumo, para distinguir níveis de análise da resposta ao preço.
+- [Cameron, Gelbach e Miller (2008). *Bootstrap-based improvements for inference with clustered errors*](https://doi.org/10.1162/rest.90.3.414) e [Cameron e Miller (2015). *A practitioner's guide to cluster-robust inference*](https://facultysites.dss.ucdavis.edu/research/Cameron_Miller_JHR_2015_February.pdf). Contexto para inferência com dependência e poucos grupos. Não são a fonte do estimador multinível usado nem de um corte de tamanho amostral.
+
+### Estatística de simulação
+
+- [Morris, White e Crowther (2019). *Using simulation studies to evaluate statistical methods*](https://doi.org/10.1002/sim.8086). Planejamento e relato de simulações, separação de métricas como viés, erro e cobertura, e quantificação da incerteza Monte Carlo.
+- [Kang, Schwartz e Verotta (2004). *A sample size computation method for non-linear mixed effects models with applications to pharmacokinetics models*](https://pubmed.ncbi.nlm.nih.gov/15287084/). Precedente de outro domínio para estudar onde medir, além de quantas medições obter. A P1 não importa seus cortes de potência ou desenhos.
+
 
 Esta vitrine apresenta resultados selecionados de uma pesquisa em preparação. Não inclui código, bases de dados, manuscrito ou pacote de reprodução.
