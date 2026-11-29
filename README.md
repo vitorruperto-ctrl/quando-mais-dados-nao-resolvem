@@ -17,6 +17,8 @@ Uma empresa pode ter centenas de registros de venda e ainda assim ter pouca info
 | **Demanda de Hursh** | Com as mesmas 20 observações em quatro níveis de preço, a recuperação conjunta foi de **81,5%** na faixa de 5:1 e **90,9%** na de 8:1. | Mantive o tamanho da amostra e o número de níveis fixos para isolar o efeito da amplitude de preços na recuperação dos parâmetros. |
 | **Multinível** | Com os mesmos 20 grupos × 10 medidas, reduzir de 95% para 5% a parcela de variação do log-preço dentro dos grupos elevou o erro do coeficiente intragrupo de **0,079 para 0,344** (RMSE). | Mantive o total de observações fixo e redistribuí a variação de preço entre os níveis intragrupo e entre grupos. |
 
+**Como ler as razões da tabela.** Na Igualação, **2:1** significa que uma alternativa teve o dobro do reforço da outra. Pense, por exemplo, em 20 recompensas para uma opção e 10 para a outra. O modelo estima como as escolhas respondem a essa diferença; a razão não é uma contagem de escolhas. Em Hursh, **5:1** significa que o maior preço testado é cinco vezes o menor (por exemplo, R$ 50 e R$ 10); **8:1** significa oito vezes. Os valores em reais são só exemplos.
+
 *Resultados de simulações nos cenários estudados. Os indicadores não são comparáveis entre modelos. Nenhum resultado estabelece um mínimo universal ou demonstra causalidade no varejo.*
 
 ## Por que o desenho importou em Hursh
@@ -39,6 +41,8 @@ Cada linha resume 1.200 repetições. Uma repetição contou como sucesso quando
 - **Separei reprodução de confirmação.** A reexecução histórica dos **32.400 ajustes** da grade principal de Hursh reproduziu os resumos numéricos. Reusar as mesmas sementes verifica o cálculo; o achado continua exploratório.
 
 ## Conclusão
+
+A pergunta central da P1 foi: **qual é o menor desenho amostral funcional para cada modelo?** Por funcional, entendo um desenho que permite estimar os parâmetros de interesse com erro aceitável segundo o critério de cada análise. Os contrastes acima mostram por que essa busca considera tanto quantas observações fazer quanto como distribuí-las. Os resultados ajudam a delimitar essa busca nos cenários testados, sem estabelecer um mínimo universal.
 
 A P1 mostrou como separar **volume de dados** de **informação útil para estimar cada parâmetro**. Ao comparar desenhos controlados, identifiquei três fontes distintas de informação: oportunidades de escolha na Igualação, amplitude de preços em Hursh e variação intragrupo no multinível. Essa distinção permite avaliar desenhos de coleta pelo que acrescentam à análise, mesmo quando têm o mesmo número de linhas.
 
