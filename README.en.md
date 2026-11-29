@@ -11,11 +11,11 @@ A retailer can have hundreds of sales records and still lack the information nee
 
 ## Results in 30 seconds
 
-| Model | What P1 found | What I would check before collecting more data |
+| Model | What P1 found | How I tested it |
 | --- | --- | --- |
-| **Generalized matching law** | With 16 simulated participants and a 2:1 reinforcement contrast, increasing choice opportunities per person from 90 to 105 raised joint recovery of the two population means from **89.4% to 91.6%**. | Whether the available alternatives were recorded at each choice opportunity. Purchase histories alone do not tell us what was available. |
-| **Hursh demand model** | Holding the sample at 20 observations across four price levels, joint recovery was **81.5%** at a 5:1 price ratio and **90.9%** at 8:1. | Whether observed prices cover parts of the curve that help distinguish its starting level from how quickly demand declines. |
-| **Multilevel model** | With the same 20 groups × 10 measurements, reducing the within-group share of log-price variation from 95% to 5% increased the RMSE of the within-group coefficient from **0.079 to 0.344**. | Whether prices vary within groups. Differences in price between groups do not supply the same information. |
+| **Generalized matching law** | With 16 simulated participants and a 2:1 reinforcement contrast, increasing choice opportunities per person from 90 to 105 raised joint recovery of the two population means from **89.4% to 91.6%**. | I held the number of participants and the reinforcement contrast fixed and varied the number of choice opportunities per person. |
+| **Hursh demand model** | Holding the sample at 20 observations across four price levels, joint recovery was **81.5%** at a 5:1 price ratio and **90.9%** at 8:1. | I held the sample size and number of price levels fixed to isolate how the price range affected parameter recovery. |
+| **Multilevel model** | With the same 20 groups × 10 measurements, reducing the within-group share of log-price variation from 95% to 5% increased the RMSE of the within-group coefficient from **0.079 to 0.344**. | I held the total number of observations fixed and redistributed price variation between the within-group and between-group levels. |
 
 *These simulation results apply to the scenarios studied. The metrics are not directly comparable across models. The study does not establish universal sample-size requirements or identify causal effects in retail.*
 
@@ -40,7 +40,7 @@ Each row summarizes 1,200 replications. A replication counted as a success when 
 
 ## Conclusion
 
-Before asking for more data, I would ask **which parameter the decision depends on** and **what variation makes it possible to estimate it**. For the matching law, that means observing choices under different reinforcement conditions; for Hursh, it means looking at where prices fall along the curve; for multilevel models, it means knowing whether variation lies within or between groups. Instead of asking “How many rows do we have?”, ask “Which observations add information for this decision?”
+P1 showed how to distinguish **data volume** from **the information needed to estimate each parameter**. By comparing controlled designs, I identified three distinct sources of information: choice opportunities for the matching law, price range for Hursh’s demand curve, and within-group variation for the multilevel model. This distinction lets us evaluate sampling designs by what they contribute to the analysis, even when they have the same number of rows.
 
 ## Selected references
 
