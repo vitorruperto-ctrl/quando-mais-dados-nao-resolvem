@@ -1,8 +1,10 @@
 **Português (Brasil)** · [English](README.en.md)
 
-# P1 | Quando mais dados não resolvem
+# Quando mais dados não resolvem
 
-**Vitor Ruperto · Pesquisa independente**  
+*Em busca do menor desenho amostral funcional para três modelos de comportamento do consumidor.*
+
+**Vitor Ruperto · Pesquisa independente · P1**  
 Economia Comportamental Operante · Simulação de Monte Carlo · Desenho amostral
 
 Uma empresa pode ter centenas de registros de venda e ainda assim ter pouca informação para estimar como a demanda responde ao preço. A P1 investiga **quanto dado é necessário e como ele precisa estar distribuído** para estimar parâmetros de três modelos usados no estudo do comportamento do consumidor.
