@@ -11,11 +11,11 @@ Uma empresa pode ter centenas de registros de venda e ainda assim ter pouca info
 
 ## Resultados em 30 segundos
 
-| Modelo | O que a P1 encontrou | O que eu verificaria na coleta |
+| Modelo | O que a P1 encontrou | Como testei |
 | --- | --- | --- |
-| **Igualação** | Com 16 participantes e contraste de reforço de 2:1, passar de 90 para 105 oportunidades por pessoa elevou a recuperação conjunta das médias populacionais de **89,4% para 91,6%**. | Se foram registradas as alternativas disponíveis em cada oportunidade de escolha. O histórico de compras sozinho não descreve o que estava disponível. |
-| **Demanda de Hursh** | Com as mesmas 20 observações em quatro níveis de preço, a recuperação conjunta foi de **81,5%** na faixa de 5:1 e **90,9%** na de 8:1. | Se os preços cobrem trechos da curva que ajudam a distinguir seu nível inicial da velocidade de queda. |
-| **Multinível** | Com os mesmos 20 grupos × 10 medidas, reduzir de 95% para 5% a parcela de variação do log-preço dentro dos grupos elevou o erro do coeficiente intragrupo de **0,079 para 0,344** (RMSE). | Se há variação de preço dentro de cada grupo. Diferenças de preço entre grupos não substituem essa informação. |
+| **Igualação** | Com 16 participantes e contraste de reforço de 2:1, passar de 90 para 105 oportunidades por pessoa elevou a recuperação conjunta das médias populacionais de **89,4% para 91,6%**. | Mantive fixos o número de participantes e o contraste de reforço e variei as oportunidades de escolha por pessoa. |
+| **Demanda de Hursh** | Com as mesmas 20 observações em quatro níveis de preço, a recuperação conjunta foi de **81,5%** na faixa de 5:1 e **90,9%** na de 8:1. | Mantive o tamanho da amostra e o número de níveis fixos para isolar o efeito da amplitude de preços na recuperação dos parâmetros. |
+| **Multinível** | Com os mesmos 20 grupos × 10 medidas, reduzir de 95% para 5% a parcela de variação do log-preço dentro dos grupos elevou o erro do coeficiente intragrupo de **0,079 para 0,344** (RMSE). | Mantive o total de observações fixo e redistribuí a variação de preço entre os níveis intragrupo e entre grupos. |
 
 *Resultados de simulações nos cenários estudados. Os indicadores não são comparáveis entre modelos. Nenhum resultado estabelece um mínimo universal ou demonstra causalidade no varejo.*
 
@@ -40,7 +40,7 @@ Cada linha resume 1.200 repetições. Uma repetição contou como sucesso quando
 
 ## Conclusão
 
-Antes de pedir mais dados, eu verificaria **qual parâmetro a decisão exige** e **qual variação permite estimá-lo**. Na Igualação, importa observar escolhas e contrastes de reforço; em Hursh, onde os preços caem na curva; no multinível, se a variação está dentro ou entre os grupos. Assim, a pergunta muda de “quantas linhas temos?” para “quais observações trazem informação nova para essa decisão?”.
+A P1 mostrou como separar **volume de dados** de **informação útil para estimar cada parâmetro**. Ao comparar desenhos controlados, identifiquei três fontes distintas de informação: oportunidades de escolha na Igualação, amplitude de preços em Hursh e variação intragrupo no multinível. Essa distinção permite avaliar desenhos de coleta pelo que acrescentam à análise, mesmo quando têm o mesmo número de linhas.
 
 ## Referências selecionadas
 
