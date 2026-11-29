@@ -17,6 +17,8 @@ A retailer can have hundreds of sales records and still lack the information nee
 | **Hursh demand model** | Holding the sample at 20 observations across four price levels, joint recovery was **81.5%** at a 5:1 price ratio and **90.9%** at 8:1. | I held the sample size and number of price levels fixed to isolate how the price range affected parameter recovery. |
 | **Multilevel model** | With the same 20 groups × 10 measurements, reducing the within-group share of log-price variation from 95% to 5% increased the RMSE of the within-group coefficient from **0.079 to 0.344**. | I held the total number of observations fixed and redistributed price variation between the within-group and between-group levels. |
 
+**How to read the ratios in the table.** In the matching law, **2:1** means that one option had twice the reinforcement of the other. Think of 20 rewards for one option and 10 for the other. The model estimates how choices respond to that difference; the ratio does not count choices. In Hursh’s model, **5:1** means the highest price tested was five times the lowest (for example, $50 and $10); **8:1** means eight times. The dollar amounts are only examples.
+
 *These simulation results apply to the scenarios studied. The metrics are not directly comparable across models. The study does not establish universal sample-size requirements or identify causal effects in retail.*
 
 ## Why design mattered for Hursh's demand curve
@@ -39,6 +41,8 @@ Each row summarizes 1,200 replications. A replication counted as a success when 
 - **I separated reproduction from confirmation.** Rerunning the **32,400 model fits** in the main Hursh grid with the original random seeds reproduced the numerical summaries. The rerun verifies the calculation; the finding remains exploratory.
 
 ## Conclusion
+
+P1 asked: **What is the smallest sampling design that works for each model?** A design works if it estimates the parameters of interest within the error criterion used for that analysis. The comparisons above show why the search considers both how many observations to collect and how to distribute them. The results narrow the search in the scenarios tested without establishing a universal minimum.
 
 P1 showed how to distinguish **data volume** from **the information needed to estimate each parameter**. By comparing controlled designs, I identified three distinct sources of information: choice opportunities for the matching law, price range for Hursh’s demand curve, and within-group variation for the multilevel model. This distinction lets us evaluate sampling designs by what they contribute to the analysis, even when they have the same number of rows.
 
