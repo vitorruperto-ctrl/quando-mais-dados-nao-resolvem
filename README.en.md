@@ -1,8 +1,10 @@
 **English** · [Português (Brasil)](README.md)
 
-# P1 | When More Data Aren't Enough
+# When More Data Aren’t Enough
 
-**Vitor Ruperto · Independent research**  
+*Finding the smallest workable sampling designs for three models of consumer behavior.*
+
+**Vitor Ruperto · Independent research · P1**  
 Operant behavioral economics · Monte Carlo simulation · Sampling design
 
 A retailer can have hundreds of sales records and still lack the information needed to estimate how demand responds to price. P1 asks **how much data do we need, and how should those data be structured?** I studied parameter recovery in three models used to analyze consumer behavior.
